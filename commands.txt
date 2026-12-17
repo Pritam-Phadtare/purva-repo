@@ -1,0 +1,10 @@
+git init
+git add "filename"
+git commit -m "message"
+git log
+git remote -v
+git remote add origin "url"
+git push origin master
+git branch 
+git branch "name"
+git checkout "branch-name"
